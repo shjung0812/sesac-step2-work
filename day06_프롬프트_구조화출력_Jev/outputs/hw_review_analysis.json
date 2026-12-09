@@ -1,0 +1,660 @@
+[
+  {
+    "review_id": 1,
+    "rating": 1,
+    "repurchase": 0.09,
+    "overall": "부정",
+    "aspects": [
+      {
+        "aspect": "사용감",
+        "sentiment": "부정",
+        "evidence": "바르면 촉촉하지 않고 건조함이 심하고 땡겨요",
+        "strength": 3
+      },
+      {
+        "aspect": "사용감",
+        "sentiment": "부정",
+        "evidence": "피부가 심하게 건조하고 땡기고 눈가에 주름골이 심하게 생기고",
+        "strength": 3
+      },
+      {
+        "aspect": "사용감",
+        "sentiment": "부정",
+        "evidence": "피부 땡김이 아주 심해요",
+        "strength": 3
+      },
+      {
+        "aspect": "기타",
+        "sentiment": "중립",
+        "evidence": "지성용이에요",
+        "strength": 1
+      },
+      {
+        "aspect": "기타",
+        "sentiment": "부정",
+        "evidence": "남편도 바른후에 주름이 심하게 잡힌다고 바르지 말라고 하구요",
+        "strength": 3
+      }
+    ]
+  },
+  {
+    "review_id": 2,
+    "rating": 1,
+    "repurchase": 0.2,
+    "overall": "부정",
+    "aspects": [
+      {
+        "aspect": "기타",
+        "sentiment": "부정",
+        "evidence": "정품이 아닌듯......",
+        "strength": 3
+      },
+      {
+        "aspect": "포장상태",
+        "sentiment": "부정",
+        "evidence": "택배박스안에 케이스없이 선크림이들어있네요ㅠ",
+        "strength": 3
+      }
+    ]
+  },
+  {
+    "review_id": 3,
+    "rating": 1,
+    "repurchase": 0.25,
+    "overall": "부정",
+    "aspects": [
+      {
+        "aspect": "포장상태",
+        "sentiment": "부정",
+        "evidence": "포장이 엉망이네요~ 상품 받으면 포장 상태가 엉망이면 내용물까지 의심스러워져요~ 포장에 신경써주세요",
+        "strength": 3
+      },
+      {
+        "aspect": "기타",
+        "sentiment": "부정",
+        "evidence": "내용물까지 의심스러워져요",
+        "strength": 2
+      }
+    ]
+  },
+  {
+    "review_id": 4,
+    "rating": 1,
+    "repurchase": 0.07,
+    "overall": "부정",
+    "aspects": [
+      {
+        "aspect": "사용감",
+        "sentiment": "부정",
+        "evidence": "너무 건조하고",
+        "strength": 3
+      },
+      {
+        "aspect": "기타",
+        "sentiment": "부정",
+        "evidence": "저녁되면 얼굴에서 무슨 연탄가스 냄세가 나는거 같아요 냄새가 이상하게 변해요",
+        "strength": 3
+      },
+      {
+        "aspect": "기타",
+        "sentiment": "부정",
+        "evidence": "버렸어요",
+        "strength": 3
+      }
+    ]
+  },
+  {
+    "review_id": 5,
+    "rating": 2,
+    "repurchase": 0.47,
+    "overall": "중립",
+    "aspects": [
+      {
+        "aspect": "사용감",
+        "sentiment": "부정",
+        "evidence": "기대보다 뻑뻑해요",
+        "strength": 3
+      },
+      {
+        "aspect": "사용감",
+        "sentiment": "중립",
+        "evidence": "파데섞어서 색맞춰서 다시써보려합니다",
+        "strength": 2
+      },
+      {
+        "aspect": "사용감",
+        "sentiment": "중립",
+        "evidence": "다른썬에비해서는 괜찮은거같기도하고 모르겠슴돠",
+        "strength": 1
+      },
+      {
+        "aspect": "사용후기",
+        "sentiment": "부정",
+        "evidence": "후기보고 엄청 촉촉할줄알았는데",
+        "strength": 2
+      },
+      {
+        "aspect": "사용후기",
+        "sentiment": "부정",
+        "evidence": "후기보면 자연스런톤업이라던데 저처럼 까만사람은 둥둥될듯요",
+        "strength": 2
+      },
+      {
+        "aspect": "기타",
+        "sentiment": "중립",
+        "evidence": "제피부가얇은편이긴하나 트러블거의없는 편이구요",
+        "strength": 1
+      },
+      {
+        "aspect": "기타",
+        "sentiment": "중립",
+        "evidence": "이니스프리안티에이징세럼 썬 쓰다써서그런가",
+        "strength": 1
+      },
+      {
+        "aspect": "기타",
+        "sentiment": "부정",
+        "evidence": "톤업도 내피부가어두워서 그런지 둥둥떠보임요",
+        "strength": 2
+      }
+    ]
+  },
+  {
+    "review_id": 6,
+    "rating": 2,
+    "repurchase": 0.24,
+    "overall": "중립",
+    "aspects": [
+      {
+        "aspect": "사용감",
+        "sentiment": "긍정",
+        "evidence": "피부톤이 밝아져서 좋네요 발림성도 괜찮은편...인데 번들거림과 끈적거림이 있어요",
+        "strength": 2
+      },
+      {
+        "aspect": "사용감",
+        "sentiment": "부정",
+        "evidence": "시간이 조금 지나니 피부가 당기는 느낌이 있어서",
+        "strength": 2
+      },
+      {
+        "aspect": "기타",
+        "sentiment": "부정",
+        "evidence": "잠깐 외출할때만 쓰고 일찍 나갈땐 수분감 있는 제품으로 다시 구매했어요",
+        "strength": 2
+      }
+    ]
+  },
+  {
+    "review_id": 7,
+    "rating": 2,
+    "repurchase": 0.32,
+    "overall": "중립",
+    "aspects": [
+      {
+        "aspect": "사용감",
+        "sentiment": "부정",
+        "evidence": "향은 거의 없고 질감은 로션정도. 부드럽게 발리기는한데 촉촉함이 없음. 얼굴이 건조하게 느껴짐.",
+        "strength": 3
+      },
+      {
+        "aspect": "사용감",
+        "sentiment": "부정",
+        "evidence": "썬크림이라고 많이 바르면 완전 가부끼 됨.",
+        "strength": 3
+      },
+      {
+        "aspect": "사용감",
+        "sentiment": "긍정",
+        "evidence": "오래가고 마스크에 묻어나지 않아요.",
+        "strength": 2
+      },
+      {
+        "aspect": "사용감",
+        "sentiment": "중립",
+        "evidence": "화운데이션 기능이 더 큰 듯.",
+        "strength": 1
+      },
+      {
+        "aspect": "사용후기",
+        "sentiment": "긍정",
+        "evidence": "트러블도 없음.",
+        "strength": 2
+      },
+      {
+        "aspect": "사용후기",
+        "sentiment": "중립",
+        "evidence": "좋다는 평이 많은데 건성인 사람은 별로.",
+        "strength": 2
+      },
+      {
+        "aspect": "가격",
+        "sentiment": "중립",
+        "evidence": "가격 관련 언급 없음",
+        "strength": 1
+      },
+      {
+        "aspect": "포장상태",
+        "sentiment": "중립",
+        "evidence": "포장 관련 언급 없음",
+        "strength": 1
+      }
+    ]
+  },
+  {
+    "review_id": 8,
+    "rating": 2,
+    "repurchase": 0.65,
+    "overall": "긍정",
+    "aspects": [
+      {
+        "aspect": "사용감",
+        "sentiment": "긍정",
+        "evidence": "톤업효과도있네요 기초잘바르고 발라야 착 붙는데 아니면 들떠요",
+        "strength": 2
+      },
+      {
+        "aspect": "사용감",
+        "sentiment": "중립",
+        "evidence": "클렌징할때 꼼꼼히해야되요",
+        "strength": 1
+      },
+      {
+        "aspect": "기타",
+        "sentiment": "중립",
+        "evidence": "할인해서 구매",
+        "strength": 1
+      }
+    ]
+  },
+  {
+    "review_id": 9,
+    "rating": 3,
+    "repurchase": 0.15,
+    "overall": "부정",
+    "aspects": [
+      {
+        "aspect": "사용감",
+        "sentiment": "부정",
+        "evidence": "피부에 밀착되는 느낌과동시에 덮어놓은느낌 찝찝한느낌",
+        "strength": 3
+      },
+      {
+        "aspect": "사용감",
+        "sentiment": "긍정",
+        "evidence": "저는 되직한질감을 좋아합니다 쫀쫀한느낌이구요",
+        "strength": 2
+      },
+      {
+        "aspect": "가격",
+        "sentiment": "중립",
+        "evidence": "아까우니 참을수있는선에서까지는 바르자였는데",
+        "strength": 1
+      },
+      {
+        "aspect": "사용후기",
+        "sentiment": "부정",
+        "evidence": "어제 제가 쓰던 기본 선크림은 괜찬았는데 요건 먼가요?",
+        "strength": 2
+      },
+      {
+        "aspect": "기타",
+        "sentiment": "긍정",
+        "evidence": "색도 밝지않고 바른듯안바른듯 다 완벽한듯하였지만",
+        "strength": 2
+      },
+      {
+        "aspect": "기타",
+        "sentiment": "부정",
+        "evidence": "버려야하는 갈림길에 10 월달몇일안남았으니 바람 쌀쌀할때 한번더발라보고 또 그러면. 버려야겠습니다",
+        "strength": 2
+      }
+    ]
+  },
+  {
+    "review_id": 10,
+    "rating": 3,
+    "repurchase": 0.08,
+    "overall": "부정",
+    "aspects": [
+      {
+        "aspect": "사용감",
+        "sentiment": "부정",
+        "evidence": "발림성도 좋고 약간의 톤업도 되는건 좋으나 다만 세안하기 전까지 끈적거리는 느낌이 계속되서 피부가 답답한 면이 있음. 볼에 머리카락이 붙기도 하고 눈이 피로해지기도 해서",
+        "strength": 3
+      },
+      {
+        "aspect": "가격",
+        "sentiment": "중립",
+        "evidence": "하나만 바르려고 샀음",
+        "strength": 1
+      },
+      {
+        "aspect": "사용후기",
+        "sentiment": "부정",
+        "evidence": "다음에는 구매 안할듯",
+        "strength": 2
+      },
+      {
+        "aspect": "포장상태",
+        "sentiment": "중립",
+        "evidence": "리뷰에 포장 상태에 대한 언급이 없음",
+        "strength": 1
+      }
+    ]
+  },
+  {
+    "review_id": 11,
+    "rating": 3,
+    "repurchase": 0.15,
+    "overall": "부정",
+    "aspects": [
+      {
+        "aspect": "사용감",
+        "sentiment": "부정",
+        "evidence": "이 썬크림은 너무 끈적입니다",
+        "strength": 3
+      },
+      {
+        "aspect": "기타",
+        "sentiment": "중립",
+        "evidence": "이자녹스 화장품이라.. 평이할줄 알았는데",
+        "strength": 1
+      },
+      {
+        "aspect": "사용후기",
+        "sentiment": "중립",
+        "evidence": "리뷰 잘 안쓰는데.. 참고하시라고 올립니다",
+        "strength": 1
+      }
+    ]
+  },
+  {
+    "review_id": 12,
+    "rating": 3,
+    "repurchase": 0.12,
+    "overall": "부정",
+    "aspects": [
+      {
+        "aspect": "사용감",
+        "sentiment": "부정",
+        "evidence": "바르기 힘들고",
+        "strength": 3
+      },
+      {
+        "aspect": "사용후기",
+        "sentiment": "부정",
+        "evidence": "첫사용한날 집에와서 메이컵 지우니 기미가 엄청 진하게 올라와있었어요. 타기도 했고. 고작 세시간 외출이었는데…",
+        "strength": 3
+      },
+      {
+        "aspect": "기타",
+        "sentiment": "부정",
+        "evidence": "최악의 선크림은 바르기 힘들고,백탁이라고 생각했는데, 많이 발라도 기본역할을 못하는 경우가 최악인거같네요",
+        "strength": 3
+      },
+      {
+        "aspect": "가격",
+        "sentiment": "중립",
+        "evidence": "싼거 안사려고하다가 이자녹스라서 산건데",
+        "strength": 1
+      }
+    ]
+  },
+  {
+    "review_id": 13,
+    "rating": 4,
+    "repurchase": 0.88,
+    "overall": "긍정",
+    "aspects": [
+      {
+        "aspect": "사용감",
+        "sentiment": "긍정",
+        "evidence": "끈적이지 않고 발림성 좋아요~ 요것만 발라도 피부가 화사해져요~ 잠깐 외출시에 간단히 바르면 뽀사시~ 시간절약~좋아요~",
+        "strength": 3
+      },
+      {
+        "aspect": "사용후기",
+        "sentiment": "긍정",
+        "evidence": "이자녹스 UV 썬 프로~~ 오래전부터 요것만 사용 합니다~ 피부 커버력도 좋아요~ ... 추천합니다 ~~^^",
+        "strength": 3
+      },
+      {
+        "aspect": "기타",
+        "sentiment": "긍정",
+        "evidence": "유통기한 2027년5월~ 최근 제품이네요~~",
+        "strength": 1
+      },
+      {
+        "aspect": "가격",
+        "sentiment": "중립",
+        "evidence": "가격이나 가격에 대한 언급은 없음",
+        "strength": 1
+      },
+      {
+        "aspect": "포장상태",
+        "sentiment": "중립",
+        "evidence": "포장 상태에 대한 언급은 없음",
+        "strength": 1
+      }
+    ]
+  },
+  {
+    "review_id": 14,
+    "rating": 4,
+    "repurchase": 0.76,
+    "overall": "긍정",
+    "aspects": [
+      {
+        "aspect": "기타",
+        "sentiment": "긍정",
+        "evidence": "이자녹스 좋아하는 브런드제품이라 구매했어요",
+        "strength": 2
+      },
+      {
+        "aspect": "기타",
+        "sentiment": "긍정",
+        "evidence": "브랜드도 맘에 들고 제품도 무난하고 괜찮아요",
+        "strength": 2
+      },
+      {
+        "aspect": "기타",
+        "sentiment": "긍정",
+        "evidence": "양도 많아서 맘에 들어요",
+        "strength": 2
+      }
+    ]
+  },
+  {
+    "review_id": 15,
+    "rating": 4,
+    "repurchase": 0.8,
+    "overall": "긍정",
+    "aspects": [
+      {
+        "aspect": "사용감",
+        "sentiment": "긍정",
+        "evidence": "땀에도 강하고 적당한 보정효과도 주고 오랫동안 사용해오는 제품",
+        "strength": 3
+      },
+      {
+        "aspect": "기타",
+        "sentiment": "긍정",
+        "evidence": "오랫동안 사용해오는 제품",
+        "strength": 2
+      }
+    ]
+  },
+  {
+    "review_id": 16,
+    "rating": 4,
+    "repurchase": 0.87,
+    "overall": "긍정",
+    "aspects": [
+      {
+        "aspect": "사용감",
+        "sentiment": "긍정",
+        "evidence": "가볍게 유브이 선프로 만 바르고 다니니까 편하고 좋아",
+        "strength": 3
+      },
+      {
+        "aspect": "기타",
+        "sentiment": "긍정",
+        "evidence": "나이먹으니까 풀메이컵 하는거보다 ... 자주 애용합니다",
+        "strength": 2
+      }
+    ]
+  },
+  {
+    "review_id": 17,
+    "rating": 5,
+    "repurchase": 0.83,
+    "overall": "긍정",
+    "aspects": [
+      {
+        "aspect": "사용감",
+        "sentiment": "긍정",
+        "evidence": "자연스럽게 톤업 되고 좋아요. 화장 밀리는 것도 없고, 컨실러와도 잘 맞아요. 전 더 얇게 바르려고 스폰지에 먹여서 바르는데",
+        "strength": 3
+      },
+      {
+        "aspect": "사용감",
+        "sentiment": "긍정",
+        "evidence": "민감성 피부라 기존에 썼던 선크림은 순한 걸로만 썼고 찐득거리거나 밀리는 건 쓸 수가 없었어요",
+        "strength": 2
+      },
+      {
+        "aspect": "가격",
+        "sentiment": "긍정",
+        "evidence": "이 가격에 이 정도 퀄이면 비싼 브랜드 제품 쓸 필요 없어요",
+        "strength": 3
+      },
+      {
+        "aspect": "사용후기",
+        "sentiment": "긍정",
+        "evidence": "사계절 선크림으로 강력 추천! 내돈내산으로 구매해 2주 정도 사용 후 후기 남깁니다",
+        "strength": 3
+      },
+      {
+        "aspect": "기타",
+        "sentiment": "긍정",
+        "evidence": "지성 중건성, 여름엔 건성 분들도 잘 맞으실거예요. 제 후기가 도움이 되길 바랍니다",
+        "strength": 2
+      },
+      {
+        "aspect": "포장상태",
+        "sentiment": "중립",
+        "evidence": "포장 상태에 대한 언급은 없음",
+        "strength": 1
+      }
+    ]
+  },
+  {
+    "review_id": 18,
+    "rating": 5,
+    "repurchase": 0.6,
+    "overall": "긍정",
+    "aspects": [
+      {
+        "aspect": "사용감",
+        "sentiment": "긍정",
+        "evidence": "자외선 차단과 톤업 효과를 동시에 제공하는 선크림으로 데일리용으로 적합한 제품이라고 해요. 자연스런 톤업효과, 땀과 물에 강한 워터프루프, 저자극 순한 마무리감",
+        "strength": 3
+      },
+      {
+        "aspect": "가격",
+        "sentiment": "긍정",
+        "evidence": "2개를 저렴한 금액으로 구매할 수 있어요",
+        "strength": 2
+      },
+      {
+        "aspect": "사용후기",
+        "sentiment": "긍정",
+        "evidence": "데일리용으로 적합한 제품이라고 해요",
+        "strength": 2
+      },
+      {
+        "aspect": "포장상태",
+        "sentiment": "중립",
+        "evidence": "구매일자 4월 29일, 배송일자 4월 30일",
+        "strength": 1
+      }
+    ]
+  },
+  {
+    "review_id": 19,
+    "rating": 5,
+    "repurchase": 0.72,
+    "overall": "긍정",
+    "aspects": [
+      {
+        "aspect": "사용감",
+        "sentiment": "긍정",
+        "evidence": "가벼운 베이지 톤의 제형이 피부에 자연스럽게 밀착되어, 메이크업 베이스로도 활용 가능해요~ 촉촉한 보습감 수분감 있는 제형으로 건조함 없이 피부에 촉촉하게 발리며, 편안한 사용감을 제공합니당",
+        "strength": 3
+      },
+      {
+        "aspect": "가격",
+        "sentiment": "부정",
+        "evidence": "가격대가 다소 높음 할인할때 사는걸 추천",
+        "strength": 2
+      },
+      {
+        "aspect": "기타",
+        "sentiment": "긍정",
+        "evidence": "SPF 50+ PA+++의 높은 자외선 차단 지수로, 강한 햇빛에서도 피부를 보호가능",
+        "strength": 3
+      },
+      {
+        "aspect": "사용후기",
+        "sentiment": "중립",
+        "evidence": "향에 민감한 분들에게는 호불호 은은한 향이 있어 향에 민감한 분들에게는 호불호가 갈릴 수 있습니다. 개인적으로 무향을 선호하는데 저는 이정도 향은 괜찮았어요",
+        "strength": 2
+      },
+      {
+        "aspect": "포장상태",
+        "sentiment": "중립",
+        "evidence": "리뷰에 포장 상태에 대한 언급이 없음",
+        "strength": 1
+      }
+    ]
+  },
+  {
+    "review_id": 20,
+    "rating": 5,
+    "repurchase": 0.86,
+    "overall": "긍정",
+    "aspects": [
+      {
+        "aspect": "사용감",
+        "sentiment": "긍정",
+        "evidence": "이거 바르면 촉촉하고 붉은끼 잡아주고 잘쓰고있어요",
+        "strength": 3
+      },
+      {
+        "aspect": "가격",
+        "sentiment": "중립",
+        "evidence": "가격이나 비용에 대한 언급은 없음",
+        "strength": 1
+      },
+      {
+        "aspect": "사용후기",
+        "sentiment": "긍정",
+        "evidence": "15년? 그때부터 이자녹스 썬크림만 썼어요",
+        "strength": 3
+      },
+      {
+        "aspect": "포장상태",
+        "sentiment": "중립",
+        "evidence": "포장 상태에 대한 언급은 없음",
+        "strength": 1
+      },
+      {
+        "aspect": "기타",
+        "sentiment": "긍정",
+        "evidence": "자외선 가리는 용도와 얼굴에 붉은끼를 잡아주는 베이지색... 저에게 딱입니다",
+        "strength": 3
+      }
+    ]
+  }
+]
