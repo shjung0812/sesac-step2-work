@@ -1,0 +1,721 @@
+[
+  {
+    "adult": false,
+    "backdrop_path": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+    "genre_ids": [
+      878,
+      28,
+      12
+    ],
+    "id": 1003596,
+    "title": "어벤져스: 둠스데이",
+    "original_language": "en",
+    "original_title": "Avengers: Doomsday",
+    "overview": "천재 과학자 빅터에서 세상을 위협하는 절대적 존재로 거듭난 닥터 둠. 신의 경지에 오른 그의 등장과 함께 둠의 시대가 열리고 전 세계는 사상 초유의 위기에 직면한다. 닥터 둠에 맞서기 위해 서로 다른 세계의 히어로들이 새로운 어벤져스로 다시 뭉치고 마침내 모두의 운명을 건 피할 수 없는 전쟁의 서막이 오르는데…",
+    "popularity": 410.705,
+    "poster_path": "/mD8CgHNL2T3jRyUJcHnRqUCrW1l.jpg",
+    "release_date": "2026-12-15",
+    "softcore": false,
+    "video": false,
+    "vote_average": 8.0,
+    "vote_count": 32
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
+    "genre_ids": [
+      27,
+      53,
+      878
+    ],
+    "id": 1400940,
+    "title": "클레이페이스",
+    "original_language": "en",
+    "original_title": "Clayface",
+    "overview": "할리우드의 주연 배우로 유명 영화제 수상을 눈 앞에 두며 꿈을 이루기 직전인 ‘맷 헤이건’. 그러나 한 순간의 실수로 범죄 조직의 타겟이 되어 얼굴이 처참하게 훼손되며 그의 빛나던 인생은 하루 아침에 비극으로 뒤바뀐다. 커리어도, 사람들도 모두 잃은 ‘맷’은 과학자 ‘닥터 케이틀린’의 미완성 최첨단 나노 기술에 마지막 희망을 걸고 기적적으로 예전의 얼굴을 되찾는 데 성공하지만 기쁨도 잠시 그의 몸에는 인간의 형체마저 무너뜨리는 끔찍한 변화가 시작된다. 또한 자신을 공격한 범죄 조직에 연루된 자들의 정체를 알게 되자 걷잡을 수 없는 분노에 사로잡힌 ‘맷’은 자신의 모든 것을 빼앗아간 이들을 향한 처절한 복수에 나서는데...",
+    "popularity": 224.6656,
+    "poster_path": "/LSGpoSAlitss0KOvVakkeUToZo.jpg",
+    "release_date": "2026-10-19",
+    "softcore": false,
+    "video": false,
+    "vote_average": 7.707,
+    "vote_count": 1035
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg",
+    "genre_ids": [
+      12,
+      28,
+      14
+    ],
+    "id": 1368337,
+    "title": "오디세이",
+    "original_language": "en",
+    "original_title": "The Odyssey",
+    "overview": "10년간 이어진 트로이 전쟁을 승리로 이끈 영웅 '오디세우스'는 왕의 부재를 틈타 침탈과 권력 다툼이 벌어진 왕국에서 그를 기다리고 있는 아내 '페넬로페'와 아들 '텔레마코스'에게 돌아가기 위한 여정에 나선다. 그러나 신들의 분노를 산 그의 귀환 앞에는 거대한 폭풍과 괴물들, 그리고 거스를 수 없는 운명의 시련이 기다리고 있는데…",
+    "popularity": 204.5979,
+    "poster_path": "/8ze9OcVuFiy94s6FFPvsn4oC2e1.jpg",
+    "release_date": "2026-07-15",
+    "softcore": false,
+    "video": false,
+    "vote_average": 8.0,
+    "vote_count": 6048
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+    "genre_ids": [
+      878,
+      28,
+      12
+    ],
+    "id": 969681,
+    "title": "스파이더맨: 브랜드 뉴 데이",
+    "original_language": "en",
+    "original_title": "Spider-Man: Brand New Day",
+    "overview": "4년 전 소중한 사람들을 지키기 위해 모두의 기억에서 사라진 피터 파커. 친절한 이웃 스파이더맨으로서 뉴욕을 지키며 고독한 삶을 살아가던 피터는 어느 날, 예상치 못한 DNA 변이로 인해 통제 불가능한 힘에 사로잡히고 그의 진짜 정체를 알고 있는 적까지 마주하게 된다. 타인의 의식을 조종하는 정체불명의 존재로 인해 모두가 피터를 노리는 적이 될 수 있는 혼란 속에서 피터는 다시 위협에 빠진 MJ와 모두를 지키기 위해 스파이더맨으로 그들 앞에 서게 되는데...",
+    "popularity": 204.1415,
+    "poster_path": "/mt6uZzy7DAsncHlGGzMsyNgLR6v.jpg",
+    "release_date": "2026-07-29",
+    "softcore": false,
+    "video": false,
+    "vote_average": 8.4,
+    "vote_count": 7574
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+    "genre_ids": [
+      878,
+      28,
+      12
+    ],
+    "id": 1300968,
+    "title": "헝거게임 50번째 추첨의 날",
+    "original_language": "en",
+    "original_title": "The Hunger Games: Sunrise on the Reaping",
+    "overview": "캐피톨을 비웃어 ‘역대 최하점’을 받은 흙수저 소년 헤이미치. 모두가 소년이 가장 먼저 죽을 것이라며 돈을 걸 때, 1점짜리 천재의 머릿속엔 이미 데스게임의 룰을 부술 완벽한 설계가 끝나 있었다. 생존율 0%, 맹독의 숲에 던져진 48명의 희생양, 오직 완력만 믿고 돌진하는 엘리트들 사이에서 헤이미치의 진짜 사냥감은 다른 참가자가 아닌 ‘시스템’ 그 자체다. 무기는 필요 없다. 오직 지능으로 판을 지배하는 1점짜리 천재의 뇌지컬 생존기가 폭발한다.",
+    "popularity": 173.852,
+    "poster_path": "/6ehDHRVDtwe1oMu6EMtKC3SoVER.jpg",
+    "release_date": "2026-11-18",
+    "softcore": false,
+    "video": false,
+    "vote_average": 7.6,
+    "vote_count": 714
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
+    "genre_ids": [
+      35
+    ],
+    "id": 1515392,
+    "title": "배드 데이",
+    "original_language": "en",
+    "original_title": "Bad Day",
+    "overview": "인생 최악의 파란만장한 하루를 보내게 된 싱글맘 조이가 딸과 한 작은 약속을 지키려고 안간힘을 쓴다. 카메론 디아즈 주연의 코미디 영화.",
+    "popularity": 188.8364,
+    "poster_path": "/3fyvYNmYKlMBscYnmlMJ5BaXyAQ.jpg",
+    "release_date": "2026-12-11",
+    "softcore": false,
+    "video": false,
+    "vote_average": 6.194,
+    "vote_count": 108
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+    "genre_ids": [
+      878,
+      12
+    ],
+    "id": 1170608,
+    "title": "듄: 파트 3",
+    "original_language": "en",
+    "original_title": "Dune: Part Three",
+    "overview": "절대 권력을 상속받은 폴이 피할 수 없는 운명을 선택하며 마주하게 되는 거대한 전쟁과 갈등을 그린 액션 블록버스터",
+    "popularity": 147.1362,
+    "poster_path": "/9gbBQGNb9q5HEEbU69uyxcwR1r.jpg",
+    "release_date": "2026-12-15",
+    "softcore": false,
+    "video": false,
+    "vote_average": 5.6,
+    "vote_count": 31
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+    "genre_ids": [
+      28,
+      80,
+      53
+    ],
+    "id": 1437511,
+    "title": "은행 털이 가이드",
+    "original_language": "en",
+    "original_title": "How to Rob a Bank",
+    "overview": "피츠버그의 한 은행에 들이닥친 강도가 임신한 손님에게 다가가더니, 태어날 아이의 대학 등록금에 보태라며 지폐 한 뭉치를 쥐여 준다. 그날의 범행을 직접 찍고 편집해 유튜브에 올린 건 다름 아닌 강도들, 늑대 가면을 쓴 라이언과 그의 동료들이다. 석 달 동안 턴 은행은 열다섯 곳, 이들의 채널에 쌓인 조회 수는 9억 회. 시청자들은 훔친 돈으로 동네 쉼터를 돕는 강도들에게 환호하지만, FBI 요원 존 웨스트는 영상을 몇 번이나 돌려 봐도 가면 뒤의 얼굴을 알아낼 수가 없다. 웨스트는 가택 연금 중인 소프트웨어 개발자 레이건 가드너를 찾아가 수사를 도와주면 자유를 되찾게 해 주겠다고 제안한다. 두 사람이 라이언의 행방을 쫓는 사이, 다른 도시에서도 그의 영상을 보던 사람들이 하나둘 직접 은행을 털기 시작하는데...",
+    "popularity": 123.2957,
+    "poster_path": "/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+    "release_date": "2026-11-10",
+    "softcore": false,
+    "video": false,
+    "vote_average": 6.639,
+    "vote_count": 209
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
+    "genre_ids": [
+      16,
+      14,
+      12
+    ],
+    "id": 791523,
+    "title": "와일드우드",
+    "original_language": "en",
+    "original_title": "Wildwood",
+    "overview": "어린 남동생이 까마귀 떼에게 납치되자, 당차고 고집 센 십 대 소녀 프루는 동생을 되찾기 위해 필사적인 구출 작전에 나선다. 그녀가 향한 곳은 오리건주 포틀랜드 너머에 숨겨진 금단의 숲, ‘와일드우드’. 이곳은 말을 하는 동물들과 무법자들, 신비로운 존재들이 살아가는 낯선 세계다. 프루는 어딘가 어설프지만 충직한 친구 커티스와 함께 숲속으로 들어가고, 동생을 찾아 헤매는 과정에서 서로 대립하는 여러 세력과 마주한다. 한편, 어린 아들을 잃은 슬픔과 집착에 사로잡힌 마녀 알렉산드라는 아들을 되찾기 위해 숲 전체를 위협하는 위험한 계획을 추진하고 있다. 점차 와일드우드의 운명을 둘러싼 거대한 갈등에 휘말린 프루와 커티스. 동생을 구하기 위한 여정은 숲의 미래를 지키기 위한 모험으로 확대되고, 프루는 그 과정에서 자신도 미처 알지 못했던 용기와 내면의 힘을 발견하게 된다. 소중한 가족과 위기에 처한 와일드우드를 지키기 위해, 프루는 자신의 모든 것을 건 선택을 해야 한다.",
+    "popularity": 119.8786,
+    "poster_path": "/31ZIoqUppTo6k0TVCxTJ5k701LU.jpg",
+    "release_date": "2026-10-22",
+    "softcore": false,
+    "video": false,
+    "vote_average": 8.3,
+    "vote_count": 453
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+    "genre_ids": [
+      10751,
+      35,
+      28,
+      14
+    ],
+    "id": 1137888,
+    "title": "가방을 든 남자",
+    "original_language": "en",
+    "original_title": "The Man with the Bag",
+    "overview": "불량 엘프가 원한을 품고 산타의 상징적인 빨간 가방을 훔치면서 크리스마스가 위기에 처한다. 일 년 중 가장 중대한 밤이 코앞으로 다가오자, 산타는 '못된 아이 명단'에서 도둑을 한 명 영입한다. 그 도둑은 범죄에 도가 튼 괴짜들을 모으고 엘프와 순록의 도움을 받아 인생에서 가장 대담한 도둑질에 도전한다.",
+    "popularity": 108.7455,
+    "poster_path": "/jZc7WWrhmVgFQ7TaOCv04NzMgaM.jpg",
+    "release_date": "2026-12-02",
+    "softcore": false,
+    "video": false,
+    "vote_average": 6.557,
+    "vote_count": 375
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
+    "genre_ids": [
+      35,
+      53
+    ],
+    "id": 1402181,
+    "title": "씬",
+    "original_language": "ta",
+    "original_title": "சீன்",
+    "overview": "한 유능한 형사가 경찰 일을 떠나려 한다. 하지만 과거에 담당했던 연쇄 살인 사건이 수면 위로 떠오르자 이를 외면하지 못하고, 괴짜들로 구성된 팀의 도움을 받아 수사를 개시한다.",
+    "popularity": 105.2742,
+    "poster_path": "/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+    "release_date": "2026-11-05",
+    "softcore": false,
+    "video": false,
+    "vote_average": 7.6,
+    "vote_count": 43
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+    "genre_ids": [
+      9648,
+      53,
+      18
+    ],
+    "id": 1623160,
+    "title": "타인의 이름으로",
+    "original_language": "es",
+    "original_title": "En nombre de otro",
+    "overview": "크리스마스이브 아침. 한 남자가 경찰서를 찾아가 두 명 어쩌면 세 명을 살해했다고 자백한다. 하지만 남자의 자백 뒤에는 답하기 더 어려운 의문이 남는다. 왜 하필 지금 자수하기로 했을까? 자백을 통해 무엇을 얻으려는 것일까? 여기서부터 남자의 이야기는 모든 상식을 뒤엎는, 종결된 듯 보였던 또 다른 사건과 얽히기 시작한다.",
+    "popularity": 98.9949,
+    "poster_path": "/90DQ2n1DbTsJSYowJAVynB0Kmtd.jpg",
+    "release_date": "2026-12-11",
+    "softcore": false,
+    "video": false,
+    "vote_average": 8.005,
+    "vote_count": 96
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
+    "genre_ids": [
+      99
+    ],
+    "id": 1765072,
+    "title": "유 캔 씨 에브리씽",
+    "original_language": "en",
+    "original_title": "You Can See Everything",
+    "overview": "실리콘밸리의 혁신적인 기업가에서 전 세계를 속인 희대의 사기꾼으로 전락한 엘리자베스 홈즈가 교도소 입소를 34일 앞두고 다큐멘터리 제작진을 집으로 초대하면서 시작된 3년간의 기록을 담은 다큐멘터리",
+    "popularity": 82.4196,
+    "poster_path": "/9Qd6XmchupY6LCnxACo539JOTip.jpg",
+    "release_date": "2026-10-16",
+    "softcore": false,
+    "video": false,
+    "vote_average": 8.3,
+    "vote_count": 539
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/9vNW8ysMKIbefbEQOFEZIKpMqwZ.jpg",
+    "genre_ids": [
+      28,
+      14
+    ],
+    "id": 1153576,
+    "title": "스트리트 파이터",
+    "original_language": "en",
+    "original_title": "Street Fighter",
+    "overview": "1993년, 숙명의 라이벌 류와 켄은 미스터리한 여성 춘리의 제안으로 세계 최강의 파이터들이 모인 '월드 워리어 토너먼트'에 참여하게 된다. 라운드가 거듭될수록 두 사람은 목숨을 건 배틀 로얄 속에 숨겨진 거대한 음모의 실체를 마주하게 되는데…",
+    "popularity": 73.4881,
+    "poster_path": "/3EgtiR2ewNQxjJ1qizhDe4IrpPk.jpg",
+    "release_date": "2026-10-13",
+    "softcore": false,
+    "video": false,
+    "vote_average": 6.5,
+    "vote_count": 672
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg",
+    "genre_ids": [
+      878,
+      12,
+      35
+    ],
+    "id": 687163,
+    "title": "프로젝트 헤일메리",
+    "original_language": "en",
+    "original_title": "Project Hail Mary",
+    "overview": "눈을 떠보니 아득한 우주의 한가운데에서 깨어난 중학교 과학교사 그레이스는 희미한 기억 속에서 자신이 죽어가는 태양으로부터 지구와 인류를 살릴 마지막 희망으로 이곳에 왔다는 사실을 알게 된다. 잃어버린 기억으로 인해 모든 것이 혼란스러운 상황에서 그레이스는 우연히 우주 한복판에서 같은 목적으로 온 뜻밖의 존재 로키를 만나게 되고 그레이스와 로키는 각 두 행성의 운명을 건 마지막 미션을 수행하러 떠나게 되는데…",
+    "popularity": 71.7684,
+    "poster_path": "/94PWwAT8MYL5i5SVplngTryLATS.jpg",
+    "release_date": "2026-03-15",
+    "softcore": false,
+    "video": false,
+    "vote_average": 8.602,
+    "vote_count": 9275
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
+    "genre_ids": [
+      27,
+      878,
+      12
+    ],
+    "id": 1423191,
+    "title": "레지던트 이블: 0번째 밤",
+    "original_language": "en",
+    "original_title": "Resident Evil",
+    "overview": "의료 택배 기사 브라이언은 긴급 배달을 맡아 심야에 라쿤 시티 종합 병원으로 향한다. 눈발을 헤치며 가던 중 갑자기 차로 뛰어든 누군가를 치게 되고, 죽은 줄 알았던 이가 다시 그를 덮쳐온다. 하나인 줄 알았던 정체불명의 존재들은 끊임없이 늘어나고, 통신마저 끊긴다. 브라이언은 자신이 무엇을 배달하고 있는지도 모른 채 눈앞에 닥친 존재들을 피해 필사의 사투를 벌이는데…",
+    "popularity": 74.9057,
+    "poster_path": "/fQX4fRsagskLvCXnvPfdvh62QTG.jpg",
+    "release_date": "2026-09-16",
+    "softcore": false,
+    "video": false,
+    "vote_average": 7.524,
+    "vote_count": 2936
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
+    "genre_ids": [
+      53
+    ],
+    "id": 1255833,
+    "title": "웨일폴: 고래에 먹힌 남자",
+    "original_language": "en",
+    "original_title": "Whalefall",
+    "overview": "사라진 아버지의 유해를 찾기 위해 바다로 뛰어든 다이버 ‘제이’. 하지만 심해에서 거센 물살에 휩쓸려 무게 60톤, 길이 24m에 다르는 거대한 향유고래에게 산 채로 먹히고 만다. 공기 탱크의 잔압계는 점점 빠르게 줄어들고, 빠져나갈 곳도, 멈출 수도 없는 살아있는 고래 뱃속에서 살아남기 위한 필사의 사투를 벌이는데…",
+    "popularity": 60.5054,
+    "poster_path": "/6ke2azOZ9sfe7SMn7rPhQWd0FPD.jpg",
+    "release_date": "2026-10-14",
+    "softcore": false,
+    "video": false,
+    "vote_average": 7.198,
+    "vote_count": 500
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
+    "genre_ids": [
+      28,
+      53
+    ],
+    "id": 1562642,
+    "title": "고스트 솔저",
+    "original_language": "en",
+    "original_title": "Ghost Soldier",
+    "overview": "와이오밍의 한적한 고향 마을에서 헨리 피츠제럴드는 과거를 감춘 채 세상과 거리를 두고 조용히 살아간다. 그러나 한 자산관리 회사가 부패한 공권력과 외국 요원들을 끌어들여 이웃들의 드넓은 목장과 물줄기를 빼앗으려 들면서 마을의 평화는 무너지기 시작한다. 법도 정의도 힘없는 주민들의 편이 되어 주지 못하는 상황에서, 전직 그린베레이자 무기 체계 엔지니어였던 피츠는 오랫동안 봉인해 온 자신의 능력을 다시 꺼내 들기로 한다. 그는 이웃의 삶터를 지키겠다는 결심 하나로 은밀하게 움직이며, 상대가 누구인지조차 알지 못하는 사이 적들의 허를 찌른다. 거대한 자본과 폭력에 맞서는 한 남자의 외로운 전쟁, 그 불길은 점점 더 걷잡을 수 없이 번져 간다.",
+    "popularity": 70.9385,
+    "poster_path": "/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
+    "release_date": "2026-11-04",
+    "softcore": false,
+    "video": false,
+    "vote_average": 8.429,
+    "vote_count": 56
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/mX6cdV5VOddthRJGmpengU9Wsjo.jpg",
+    "genre_ids": [
+      27,
+      14
+    ],
+    "id": 1741617,
+    "title": "핸젤과 그레텔: 핼러윈",
+    "original_language": "en",
+    "original_title": "Hansel & Gretel's Halloween",
+    "overview": "열여섯 살이 안 된 아이들은 핼러윈 밤에 사탕을 받으러 다닐 수 없는 마을. 남매 헨젤과 그레텔은 이런 규칙쯤은 아랑곳하지 않고, 친구 매디슨과 제이콥, 테일러, 마이클을 끌어들여 몰래 밤거리로 나선다. 목표는 동네에 전설처럼 떠도는 '과자의 집'이다. 마침내 사탕으로 뒤덮인 그 집을 찾아낸 여섯 아이는 달콤한 냄새에 이끌려 문턱을 넘지만, 문 안쪽에는 끝없이 이어지는 복도와 방이 뒤엉킨 미로가 펼쳐져 있다. 집의 주인인 마녀는 아이들이 탐내는 모든 것을 덫으로 바꿔 놓았다. 가장 달콤한 유혹을 견뎌 내는 것만이 이곳을 빠져나갈 유일한 길이다. 친구들이 하나둘 초콜릿으로 변해 사라지는 사이, 마녀의 식탁은 다시 차려지고 있다.  \"가장 달콤한 것이 가장 먼저 너를 삼킨다\"",
+    "popularity": 56.7713,
+    "poster_path": "/taNnBPN5FrJqYxsiJIqAL0KhqZ.jpg",
+    "release_date": "2026-08-01",
+    "softcore": false,
+    "video": false,
+    "vote_average": 6.792,
+    "vote_count": 12
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/yE766yhgg98tKwTKd8CyNvAtmn6.jpg",
+    "genre_ids": [
+      12,
+      53
+    ],
+    "id": 1263337,
+    "title": "하트 오브 비스트",
+    "original_language": "en",
+    "original_title": "Heart of the Beast",
+    "overview": "특수부대에서 은퇴한 주임원사 제임스 벨몬트와 그의 군견 오딘. 전장에서 서로의 목숨을 지켜온 두 전우는 전쟁이 끝난 뒤에도 악몽과 트라우마에 시달린다. 둘은 수상비행기를 타고 알래스카의 외딴 호숫가를 찾아 잠시 고요한 시간을 보내지만, 돌아오는 하늘길에서 비행기가 추락하면서 문명과 단절된 광활한 황야 한가운데에 고립되고 만다. 가장 가까운 사람의 흔적까지는 무려 93킬로미터. 부상당한 몸을 이끌고 구조를 향해 걸음을 내딛은 제임스와 오딘 앞에는 거센 급류와 깎아지른 협곡, 굶주린 회색곰과 늑대 무리가 기다리고 있다. 인간의 잔혹함을 견뎌낸 개와 상처투성이가 된 사내, 이제 서로가 유일한 버팀목이 된 두 영혼은 과연 집으로 돌아갈 수 있을까?",
+    "popularity": 62.4275,
+    "poster_path": "/zC4E522V1n3H4SGdYOaiqhF5DnS.jpg",
+    "release_date": "2026-09-23",
+    "softcore": false,
+    "video": false,
+    "vote_average": 7.915,
+    "vote_count": 1532
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
+    "genre_ids": [
+      27,
+      53
+    ],
+    "id": 1339713,
+    "title": "옵세션",
+    "original_language": "en",
+    "original_title": "Obsession",
+    "overview": "니키를 짝사랑하던 베어는 골동품 상점에서 구입한 원 위시 윌로우에 니키가 자신을 가장 사랑하게 해달라고 소원을 빈다. 그날 밤, 두 사람은 연인이 되지만 벗어날 수 없는 끔찍한 일과 마주하게 되는데...",
+    "popularity": 58.9424,
+    "poster_path": "/df4rpubfWy0g7HCzBNtPLLKnoMH.jpg",
+    "release_date": "2026-05-13",
+    "softcore": false,
+    "video": false,
+    "vote_average": 8.143,
+    "vote_count": 6991
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg",
+    "genre_ids": [
+      878,
+      9648,
+      28
+    ],
+    "id": 1058424,
+    "title": "호프",
+    "original_language": "ko",
+    "original_title": "호프",
+    "overview": "지원해 줄 인력들은 산불을 끄러 갔고, 이젠 통신도 두절됐다. 호포 출장소의 범석과 성애는 노인들뿐인 마을을 지키기 위해 사투를 벌이고, 놈을 쫓아서  산으로 향했던 청년들과 성기는 되려 놈들의 사냥감이 되어 버린다. 무지가 빚어낸 불행의 씨앗은 입장의 차이를 거쳐 온 우주의 비극이 되고야  만다.",
+    "popularity": 59.2942,
+    "poster_path": "/ptqlN6mDIAqJjVA86J5eOoG82zc.jpg",
+    "release_date": "2026-07-15",
+    "softcore": false,
+    "video": false,
+    "vote_average": 7.083,
+    "vote_count": 1031
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/wxggaclXGNdO0U8u8zd8Vn0A5lV.jpg",
+    "genre_ids": [
+      878,
+      18
+    ],
+    "id": 858035,
+    "title": "클라라와 태양",
+    "original_language": "en",
+    "original_title": "Klara and the Sun",
+    "overview": "자신을 받아줄 가정을 꿈꾸는 ‘인공지능 친구’ 클라라는 상처를 간직한 소녀 조시를 만나 특별한 유대감을 쌓아간다. 클라라의 순수한 시선과 한결같은 헌신은 상실의 아픔을 겪은 조시와 가족에게 조금씩 치유와 희망을 가져온다.",
+    "popularity": 55.4224,
+    "poster_path": "/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
+    "release_date": "2026-10-21",
+    "softcore": false,
+    "video": false,
+    "vote_average": 6.097,
+    "vote_count": 93
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+    "genre_ids": [
+      16,
+      12,
+      14,
+      10751,
+      35
+    ],
+    "id": 1538497,
+    "title": "헥스: 마녀왕국",
+    "original_language": "en",
+    "original_title": "Hexed",
+    "overview": "엄마에게도, 학교에서도 남들과 조금 다른 특별한(?) 아이로 불리는 소녀 ‘빌리’는 어느 날, 우연히 마법 제어 팔찌가 풀리면서 자신도 몰랐던 마법의 힘을 깨우게 되고 지금껏 본 적 없는 마녀들의 세계 ‘헥스’로 향하게 된다. 무엇이든 할 수 있고, 될 수 있는 세계 ‘헥스’에 빠져든 ‘빌리’. 하지만 자신의 정체를 둘러싼 예언과 엄마의 비밀을 알게 되고, 막강한 마법을 지닌 세력까지 ‘빌리’ 모녀를 위협하기 시작하는데… 과연 ‘빌리’는 자신에게 주어진 특별한 운명을 받아들이고 위기에 빠진 ‘헥스’와 엄마를 구할 수 있을까!",
+    "popularity": 55.2561,
+    "poster_path": "/rgnSY4Yz3tm8gutVedML3d8UYWy.jpg",
+    "release_date": "2026-11-25",
+    "softcore": false,
+    "video": false,
+    "vote_average": 6.428,
+    "vote_count": 118
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/o8PMOYYbVRMXUmBoVOMuhzMmRpb.jpg",
+    "genre_ids": [
+      28,
+      12,
+      14,
+      18
+    ],
+    "id": 656908,
+    "title": "라마야나",
+    "original_language": "hi",
+    "original_title": "रामायणम्",
+    "overview": "고대 왕국 아요디아의 왕자 라마는 형제들과 함께 자라며 왕위를 이을 자로서 덕과 무예를 갈고닦는다. 수많은 시험을 이겨내고 미틸라의 공주 시타와 혼인한 그는 백성의 축복 속에 왕위 계승을 눈앞에 두지만, 아버지 다샤라타 왕이 오래전에 맺은 약속 하나가 모든 것을 뒤바꾼다. 라마는 아버지의 맹세를 지키기 위해 왕좌를 내려놓고 14년의 유배길에 오르고, 시타와 아우 락슈마나는 기꺼이 그 뒤를 따른다. 한편 바다 건너 황금의 섬 랑카에서는 불멸의 힘을 손에 넣은 마왕 라바나가 복수의 칼날을 갈고 있다. 숲속의 고요한 나날이 이어지던 어느 날, 아득한 옛날부터 라마와 라바나의 운명을 하나로 묶어 온 예언이 마침내 움직이기 시작하는데...",
+    "popularity": 54.4594,
+    "poster_path": "/gDiqnP9G9lO3ciafEMVEjvzAXKN.jpg",
+    "release_date": "2026-11-05",
+    "softcore": false,
+    "video": false,
+    "vote_average": 7.366,
+    "vote_count": 93
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
+    "genre_ids": [
+      28,
+      35
+    ],
+    "id": 1625106,
+    "title": "페르마프로스트",
+    "original_language": "sv",
+    "original_title": "Permafrost",
+    "overview": "치명적인 바이러스가 범죄자의 수중에 들어간다. 스톡홀름의 노벨상 시상식에서 벌어질 습격을 막기 위해 상극인 두 경찰이 마지못해 팀을 이룬다.",
+    "popularity": 53.1647,
+    "poster_path": "/oC0klFKBs9KqSWSslMWW7OEJxJA.jpg",
+    "release_date": "2026-12-10",
+    "softcore": false,
+    "video": false,
+    "vote_average": 6.8,
+    "vote_count": 30
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
+    "genre_ids": [
+      878,
+      27,
+      28
+    ],
+    "id": 1381071,
+    "title": "고질라 마이너스 제로",
+    "original_language": "ja",
+    "original_title": "ゴジラ-0.0",
+    "overview": "1949년, 고질라가 사가미만 깊은 바닷속으로 가라앉은 지 2년이 흘렀다. 폐허가 된 일본은 고통스러운 재건 끝에 조금씩 일상을 되찾아 가고, 특공대 출신 조종사였던 시키시마 코이치도 노리코와 결혼하여 입양한 딸 아키코와 함께 소박한 행복을 꾸려 간다. 그러나 힘겹게 얻어낸 평화는 오래가지 않는다. 마쓰모토 시에 정체불명의 용을 닮은 괴수가 나타나 폭풍 같은 바람과 중력 광선으로 도시를 송두리째 들어 올려 부수기 시작한 것이다. '기도라'라는 이름이 붙은 그 괴수는 걷잡을 수 없이 성장하며 일본 전역을 공포로 몰아넣고, 인간의 무기는 그 앞에서 아무런 힘도 쓰지 못한다. 절망이 짙어지던 그때 바다 저편에서 더 거대하고 더 사나워진 그림자가 다시 깨어나고, 살아남았다는 죄책감을 안고 살아온 코이치는 지켜야 할 가족을 뒤로한 채 또다시 조종석에 오를 결심을 한다. 세 번째 기회는 없다. 모든 것이 이곳에서 끝난다...",
+    "popularity": 52.8084,
+    "poster_path": "/jAnvCNteeMqvgG3moyBF20fIdn1.jpg",
+    "release_date": "2026-11-03",
+    "softcore": false,
+    "video": false,
+    "vote_average": 7.607,
+    "vote_count": 365
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "id": 1379537,
+    "title": "더 갤러리스트",
+    "original_language": "en",
+    "original_title": "The Gallerist",
+    "overview": "아트 바젤 마이애미 비치의 화려함 속에서 이혼의 상처와 재정난을 안고 버티는 신진 갤러리스트 폴리나 폴린스키는 데뷔 전시를 앞두고 마지막 기회를 맞는다. 조수의 조언에 마지못해 아트 인플루언서 댈턴 하드베리에게 신진 작가 스텔라 버지스의 솔로 쇼를 먼저 보여 주기로 하지만, 예상치 못한 사건으로 우연히 생겨 버린 시신이 그녀의 계획을 뒤흔든다. 폴리나는 그 시신을 전시의 중심 작품으로 둔갑시키기로 결심하고, 살아남기 위한 즉흥적인 선택은 곧 기만과 욕망이 얽힌 정교한 게임으로 번진다. 전시 개막 시간은 점점 다가오고 인플루언서와 경찰이 하나둘 모여드는데, 이 거짓말은 끝까지 감춰질 수 있을까?  \"완벽한 전시를 위해서라면, 무엇이든 작품이 된다\"",
+    "popularity": 43.1403,
+    "poster_path": "/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+    "release_date": "2026-12-04",
+    "softcore": false,
+    "video": false,
+    "vote_average": 6.174,
+    "vote_count": 118
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
+    "genre_ids": [
+      16,
+      10751,
+      35,
+      12,
+      14
+    ],
+    "id": 1595124,
+    "title": "스텝스",
+    "original_language": "en",
+    "original_title": "Steps",
+    "overview": "독특한 매력이 넘치는 액션 코미디. 신데렐라의 '못된' 의붓자매 릴리스가 요정 대모의 요술봉을 훔치면서 우리가 알던 동화 속 이야기가 완전히 뒤집힌다.",
+    "popularity": 44.7951,
+    "poster_path": "/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
+    "release_date": "2026-11-20",
+    "softcore": false,
+    "video": false,
+    "vote_average": 7.386,
+    "vote_count": 237
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+    "genre_ids": [
+      14,
+      35
+    ],
+    "id": 1567605,
+    "title": "스크루지: 크리스마스 캐럴",
+    "original_language": "en",
+    "original_title": "Ebenezer",
+    "overview": "거지도 구걸하지 않을 만큼 괴팍한 구두쇠 영감 스크루지. 모두가 즐거운 크리스마스조차 그에겐 시끌벅적하고 성가신 하루일 뿐이다. 그러던 크리스마스 이브, 그의 앞에 죽은 동업자의 유령이 나타나 지금처럼 살아간다면 끔찍한 운명을 맞이하게 될 것이라 경고하고, 이를 증명하기라도 하듯 곧이어 과거, 현재, 미래의 유령들이 차례로 스크루지를 찾아오며 그는 자신의 삶을 뒤바꿀 기묘한 모험을 하게 되는데…",
+    "popularity": 41.914,
+    "poster_path": "/mgWk3zPFLKisvKNtJGf6zxDX5gA.jpg",
+    "release_date": "2026-11-11",
+    "softcore": false,
+    "video": false,
+    "vote_average": 7.5,
+    "vote_count": 323
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/hLVFiEzMDsYk6CW5kpPE1T7f4WL.jpg",
+    "genre_ids": [
+      27,
+      53,
+      9648
+    ],
+    "id": 1480276,
+    "title": "인헤릿",
+    "original_language": "th",
+    "original_title": "คุณยายวรนาฏ",
+    "overview": "수십 년간 소식이 끊겼던 워라낫 할머니가 가족들 앞에 나타난다. 카리스마 넘치는 아름다운 모습을 그대로 간직한 그녀의 등장에 집안은 재회의 반가움보다 불길한 긴장감으로 휩싸인다. 가문의 오래되고 무시무시한 비밀이 하나둘씩 드러나는 가운데, 유일하게 워라낫을 따르는 순수한 손녀 우이가 18세 생일을 맞는다.",
+    "popularity": 41.1607,
+    "poster_path": "/cM32qqkGKN9iHT0YK7zxe7ZR85Z.jpg",
+    "release_date": "2026-11-19",
+    "softcore": false,
+    "video": false,
+    "vote_average": 6.0,
+    "vote_count": 2
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/smZ8BT4Vzw4iCEppTLCnN8jNYtn.jpg",
+    "genre_ids": [
+      27
+    ],
+    "id": 1400837,
+    "title": "아더 마미",
+    "original_language": "en",
+    "original_title": "Other Mommy",
+    "overview": "일에 쫓겨 늘 집을 비우는 엄마 ‘어슐라’와 집안을 돌보는 아빠 ‘러셀’ 사이에서 자란 어린 소녀 ‘벨라’는 어느 날 자신의 방에서 엄마와 똑같이 생긴 존재 ‘아더 마미’를 마주한다. “네 마음속으로 들어가도 될까?” 정체불명의 존재는 ‘벨라’에게 같은 질문을 반복하고, 점차 ‘벨라’는 물론 가족 전체의 일상에 깊숙이 파고들기 시작하는데…",
+    "popularity": 39.9385,
+    "poster_path": "/2wlzy9T4jsaFAqUtPQNwBj41DYN.jpg",
+    "release_date": "2026-10-07",
+    "softcore": false,
+    "video": false,
+    "vote_average": 6.587,
+    "vote_count": 784
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/cVXhhqmeZ9xIQTJ2PGsz8XB0BwT.jpg",
+    "genre_ids": [
+      12,
+      28
+    ],
+    "id": 1796104,
+    "title": "오메가",
+    "original_language": "en",
+    "original_title": "Omega",
+    "overview": "거대한 쓰나미에서 살아남은 라벤은 오메가라고 불리는 거대 생물들이 사는 외딴섬 교도소에 유배된다. 그러나 새로운 공포가 나타나자, 그녀는 자유가 위태로워지더라도 역사가 반복되는 것을 막아야만 한다.",
+    "popularity": 45.8206,
+    "poster_path": "/cr6tn46uLEk5WgNBUcn6S87TJUF.jpg",
+    "release_date": "2026-10-29",
+    "softcore": false,
+    "video": false,
+    "vote_average": 5.941,
+    "vote_count": 17
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
+    "genre_ids": [
+      35,
+      10749
+    ],
+    "id": 1400336,
+    "title": "미트 페어런츠 4",
+    "original_language": "en",
+    "original_title": "Focker In-Law",
+    "overview": "전직 중앙정보국 요원인 깐깐한 장인 잭 번스의 혹독한 검증을 간신히 통과하고 평화를 되찾았던 그렉 포커. 세월이 흘러 어느덧 성인이 된 아들 헨리가 연방수사국 인질 협상가 출신의 당찬 여자친구 올리비아 존스를 집으로 데려오면서 조용하던 가족에게 다시금 파란이 일어난다. 헨리가 가족들 앞에서 올리비아에게 청혼하겠다고 폭탄선언을 하자, 사람의 심리를 교묘하게 조종하도록 훈련받은 그녀가 순진한 아들과는 전혀 어울리지 않는다고 판단한 그렉은 깊은 의심과 불안에 휩싸인다. 설상가상으로 장인인 잭마저 거침없는 성격의 올리비아를 유독 마음에 들어 하면서 집안의 분위기는 걷잡을 수 없는 혼란으로 치닫기 시작한다. 과거 자신이 그토록 두려워했던 강압적인 장인의 모습을 스스로 닮아가는 가운데, 그렉은 과연 아들의 결혼을 무사히 받아들일 수 있을까?",
+    "popularity": 39.5272,
+    "poster_path": "/2IfBmpzSuHzjThm2RxgYjIRCU11.jpg",
+    "release_date": "2026-11-21",
+    "softcore": false,
+    "video": false,
+    "vote_average": 7.006,
+    "vote_count": 156
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/wM4LLukeBIfhjn7LcVP6VIced4p.jpg",
+    "genre_ids": [
+      18,
+      10752
+    ],
+    "id": 1422041,
+    "title": "라 볼라 네그라",
+    "original_language": "es",
+    "original_title": "La bola negra",
+    "overview": "1932년과 1937년, 그리고 2017년을 오가며 서로 연결된 세 게이 남성의 삶을 따라간다. 1932년에는 아버지의 뜻에 따라 지역 사교 클럽의 가입 심사대에 오르는 스무 살 청년이 있고, 1937년에는 내전의 한복판에서 비극적인 사랑이 피어오르며, 2017년에는 이 모든 이야기를 뒤늦게 추적하는 한 인물의 여정이 이어진다.",
+    "popularity": 40.3889,
+    "poster_path": "/fbMdcemhmAed9jkKTzUKYoSpSnl.jpg",
+    "release_date": "2026-09-25",
+    "softcore": false,
+    "video": false,
+    "vote_average": 7.8,
+    "vote_count": 348
+  }
+]
