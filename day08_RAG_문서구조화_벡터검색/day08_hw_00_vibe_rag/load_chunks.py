@@ -18,13 +18,28 @@ CHROMA_PATH = BASE_DIR / "chroma_db"
 COLLECTION_NAME = "youth_welfare_2026"
 
 
+def sections_for(metadata: dict) -> list[str]:
+    """Keep the printed section and add a broader housing label where needed."""
+    sections = [metadata["section"]]
+    if (
+        metadata["section"] == "주거대출"
+        or metadata["service_title"] == "창업기숙사 사업"
+    ):
+        if "주거지원" not in sections:
+            sections.append("주거지원")
+    return sections
+
+
 def load_chunks() -> int:
     """Embed the saved chunks, upsert them, and return the collection size."""
     rows = json.loads(CHUNKS_PATH.read_text(encoding="utf-8"))
-    documents = [
-        Document(page_content=row["page_content"], metadata=row["metadata"])
-        for row in rows
-    ]
+    documents = []
+    for row in rows:
+        metadata = row["metadata"].copy()
+        metadata["section"] = sections_for(metadata)
+        documents.append(
+            Document(page_content=row["page_content"], metadata=metadata)
+        )
     ids = [
         str(
             uuid5(
@@ -55,7 +70,8 @@ def load_chunks() -> int:
 
 def main() -> None:
     stored_count = load_chunks()
-    print(f"만든 청크 수: {len(json.loads(CHUNKS_PATH.read_text(encoding='utf-8')))}")
+    source_count = len(json.loads(CHUNKS_PATH.read_text(encoding="utf-8")))
+    print(f"만든 청크 수: {source_count}")
     print(f"Chroma 저장 개수: {stored_count}")
     print(f"저장 위치: {CHROMA_PATH.relative_to(BASE_DIR)}")
 
