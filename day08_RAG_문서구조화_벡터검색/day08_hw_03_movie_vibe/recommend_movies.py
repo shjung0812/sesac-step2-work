@@ -110,7 +110,10 @@ def build_filter(conditions: MovieSearchConditions) -> dict | None:
     return {"$and": clauses}
 
 
-def extract_conditions(question: str) -> MovieSearchConditions:
+def extract_conditions(
+    question: str,
+    chat_model: ChatUpstage | None = None,
+) -> MovieSearchConditions:
     load_dotenv()
     if not os.getenv("UPSTAGE_API_KEY"):
         raise SystemExit("UPSTAGE_API_KEY가 설정되지 않았습니다. .env 설정을 확인해 주세요.")
@@ -133,9 +136,8 @@ def extract_conditions(question: str) -> MovieSearchConditions:
             ("human", "질문: {question}"),
         ]
     )
-    extractor = prompt | ChatUpstage(model="solar-mini-4-5").with_structured_output(
-        MovieSearchConditions
-    )
+    model = chat_model or ChatUpstage(model="solar-mini-4-5")
+    extractor = prompt | model.with_structured_output(MovieSearchConditions)
     return extractor.invoke(
         {
             "question": question,
@@ -147,8 +149,14 @@ def extract_conditions(question: str) -> MovieSearchConditions:
     )
 
 
-def recommend_movies(question: str) -> dict:
-    conditions = extract_conditions(question)
+def recommend_movies(
+    question: str,
+    chat_model: ChatUpstage | None = None,
+) -> dict:
+    if chat_model is None:
+        load_dotenv()
+    model = chat_model or ChatUpstage(model="solar-mini-4-5")
+    conditions = extract_conditions(question, chat_model=model)
     available_genres, _, _, _ = load_catalog()
     unknown_genres = [
         genre for genre in conditions.genre_names if genre not in available_genres
@@ -210,9 +218,7 @@ def recommend_movies(question: str) -> dict:
             ),
         ]
     )
-    answerer = answer_prompt | ChatUpstage(
-        model="solar-mini-4-5"
-    ).with_structured_output(RecommendationDraft)
+    answerer = answer_prompt | model.with_structured_output(RecommendationDraft)
     draft = answerer.invoke(
         {
             "question": question,
