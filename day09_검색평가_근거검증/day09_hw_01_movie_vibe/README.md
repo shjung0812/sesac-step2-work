@@ -164,7 +164,7 @@ Supabase(PostgreSQL)와 일반 벡터 DB(Chroma)는 하이브리드 검색 방�
 - [v] Codex 요청(구현 계획): "질문과 후보 Document 목록을 받아 리랭커 점수로 다시 정렬해 상위 3편을 점수와 함께 돌려주는 리랭킹 함수의 구현 계획을 보여 줘. 모델은 한 번만 불러오게 해 줘"
 - [v] 계획을 읽고 모르는 부분은 되물은 뒤 승인하고 구현
 - [v] Codex 요청(결과 확인): "골든셋 질문 3개 각각에 대해 리랭킹 전 후보 10편의 순서와 리랭킹 뒤 상위 3편을 점수와 함께 보여 줘"
-- [ ] commit
+- [v] commit
 
 ### 9단계 검색 설정 4개 비교
 
@@ -186,18 +186,18 @@ Supabase(PostgreSQL)와 일반 벡터 DB(Chroma)는 하이브리드 검색 방�
 - [v] Codex 요청(최종 비교): "고른 설정을 판사 모델로 6지표를 다시 재서 5단계 베이스라인과 한 표로 비교해 줘"
 - [v] 최종 비교 결과를 05절에 적기
 - [v] Codex 요청(답 함수): "질문 하나를 받아 내가 고른 설정으로 검색하고 근거 답변 함수로 답한 결과를 돌려주는 답 함수를 만들어 줘"
-- [ ] commit
+- [v] commit
 
 ### 10단계 Streamlit 대화 화면
 
 **목표:** `streamlit_app.py` 의 `make_reply` 가 Solar 대신 9단계 답 함수를 부르게 바꿉니다. 답할 근거가 있으면 답 말풍선에 근거 번호가 붙은 답과 근거 영화 카드를 보입니다. 확인할 수 없으면 카드 대신 안내를 보입니다.
 
-- [ ] Codex 요청(화면 구성): "답과 근거 영화 카드를 말풍선에 어떻게 보이면 좋을지, 확인 불가일 때 무엇을 보일지, 벡터 DB 와 모델을 질문마다 새로 만들지 않으려면 어떻게 하면 되는지 추천해 줘"
-- [ ] 05절에 기술적 의사결정 적기
-- [ ] Codex 요청(구현 계획): "streamlit_app.py 의 make_reply 가 9단계 답 함수를 부르도록 고치는 구현 계획을 보여 줘"
-- [ ] 계획을 읽고 모르는 부분은 되물은 뒤 승인하고 구현
-- [ ] 화면에서 질문 유형마다 하나씩(영어로만 저장된 이름을 한글로 묻는 질문과 문서 밖 질문 포함) 물은 뒤 대화가 쌓인 화면을 캡처해 `outputs/` 에 저장하기
-- [ ] commit
+- [v] Codex 요청(화면 구성): "답과 근거 영화 카드를 말풍선에 어떻게 보이면 좋을지, 확인 불가일 때 무엇을 보일지, 벡터 DB 와 모델을 질문마다 새로 만들지 않으려면 어떻게 하면 되는지 추천해 줘"
+- [v] 05절에 기술적 의사결정 적기
+- [v] Codex 요청(구현 계획): "streamlit_app.py 의 make_reply 가 9단계 답 함수를 부르도록 고치는 구현 계획을 보여 줘"
+- [v] 계획을 읽고 모르는 부분은 되물은 뒤 승인하고 구현
+- [v] 화면에서 질문 유형마다 하나씩(영어로만 저장된 이름을 한글로 묻는 질문과 문서 밖 질문 포함) 물은 뒤 대화가 쌓인 화면을 캡처해 `outputs/` 에 저장하기
+- [v] commit
 
 ## 05. 기술적 의사결정
 
@@ -305,6 +305,6 @@ id, title, original_title, release_date, genres, runtime, vote_average, vote_cou
 - 저장 파일: `outputs/movie_search_settings_jev.json`(42문항의 검색·답변, 문서 밖 거절 확인, 4설정의 문항별/유형별/전체 Jev 점수), `outputs/movie_search_settings_final_judge.json`(선택 설정 판사 모델 문항별 점수·판정 이유·평균), `09_search_settings.py`(평가 및 선택 설정 답 함수).
 
 ### 10단계 Streamlit 대화 화면
-- 에이전트 추천과 근거:
-- 내 의견:
-- 최종 결정과 이유:
+- 에이전트 추천과 근거: 9단계에서 Jev 평균이 가장 높았던 `리랭킹만` 설정의 `answer_with_selected_setting`을 대화 답 함수로 연결한다. 답 말풍선 뒤에 검색 순위와 일치하는 근거 번호, 포스터, 제목, 원제, 개봉일, 장르, 평점·투표 수를 카드로 보이고 Document 본문은 열어서 확인하게 한다. 확인 불가 답변은 정해 둔 문장만 보여 주고 검색 카드도 숨긴다. Streamlit 공식 문서는 대화 상태를 `st.session_state`에 보관하고 채팅 입력에 `st.chat_input`/`st.chat_message`, DB나 모델 같은 객체에 `st.cache_resource`를 쓰는 방법을 설명한다. 설치 버전은 1.68.0이며 Context7에는 이 버전 문서가 없어 현재 문서를 확인했다([Streamlit 채팅·상태 문서](https://docs.streamlit.io/develop/tutorials/llms/chat-response-feedback), [Streamlit cache_resource 문서](https://docs.streamlit.io/develop/api-reference/caching-and-state/st.cache_resource)).
+- 내 의견: 추천에 동의한다. 검색 답변과 근거 영화가 같이 보여야 출처를 확인할 수 있고, 검색된 영화가 질문과 무관한 문서 밖 질문에는 카드를 감춰야 혼동이 적다. 화면 아래 TMDB 출처 고지는 유지한다.
+- 최종 결정과 이유: `streamlit_app.py`가 `09_search_settings.py`의 선택 답 함수를 한 번 불러 재사용하고, 메시지와 표시용 영화 카드 자료는 세션 상태에 저장한다. 검색 결과에 확인 불가 표현이 있으면 답을 표준 문장으로 바꾸고 카드는 숨긴다. 실제 문서 밖 질문에서 답 함수가 다른 영화에 관한 근거를 덧붙이는 경우를 확인해 이 화면 규칙을 적용했다. 질문 6개(줄거리, 장르, 감독, 출연, 원제, 문서 밖)를 실행했고, 영어 이름만 저장된 감독 `Jake Szymanski`를 “제이크 시만스키”로 물었을 때 `배드 데이`가 근거 1번으로 검색됐다. 포스터 URL 11개는 모두 HTTP 200이었다. 대화 캡처는 `outputs/movie_rag_chat.png`에 저장했다.
