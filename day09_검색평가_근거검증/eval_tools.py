@@ -53,7 +53,8 @@ class SolarJudge(DeepEvalBaseLLM):
     """
 
     def __init__(self, model=JUDGE_MODEL, fallback=FALLBACK_MODEL, retries=3):
-        load_env()  # .env 의 UPSTAGE_API_KEY 를 읽습니다
+        if not os.getenv("UPSTAGE_API_KEY"):
+            load_env()  # 환경 변수에 키가 없을 때만 공통 .env 위치를 읽습니다
         self.model_name = model
         self.retries = retries
         self.llm = ChatUpstage(model=model, base_url="https://api.upstage.ai/v1", temperature=0)

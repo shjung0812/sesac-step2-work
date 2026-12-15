@@ -29,7 +29,8 @@ ANSWER_NOUL = "actual_output 은 expected_output 과 같은 사실을 말한다.
 
 def make_jev():
     """.env 의 TIMELY_API_KEY 로 Jev 를 부르는 DeepEval 모델(TypeSafeModel)을 만듭니다."""
-    load_env()  # 9일차 폴더와 그 위 폴더의 .env 를 읽습니다
+    if not os.getenv("TIMELY_API_KEY"):
+        load_env()  # 환경 변수에 키가 없을 때만 공통 .env 위치를 읽습니다
     return TypeSafeModel(model="jev",  # Timely Router 의 Jev 모델 이름
                          api_key=os.getenv("TIMELY_API_KEY"),  # DeepEval 기본값(TYPESAFE_API_KEY) 대신 Timely Router 키
                          base_url="https://api.timelyrouter.ai")  # Timely Router 주소
