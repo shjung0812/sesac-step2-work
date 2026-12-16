@@ -107,7 +107,7 @@ def _get_youtube_json(
 
 @tool(args_schema=SearchVideosInput)
 def search_videos(query: str, max_results: int = 5) -> str:
-    """검색어에 맞는 YouTube 영상을 찾아 제목, 채널, ID, URL을 반환합니다."""
+    """YouTube에서만 검색해 영상 제목, 채널, ID, URL을 반환합니다."""
     query = query.strip()
     if not query:
         return "검색어를 입력해 주세요."
