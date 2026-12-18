@@ -1,0 +1,20 @@
+[
+  {
+    "example": "충분한 예시",
+    "status": "ready",
+    "is_sufficient": true,
+    "issues": [],
+    "followup_question": null,
+    "response_message": "회사 설명과 직무 내용을 확인했습니다."
+  },
+  {
+    "example": "보완이 필요한 예시",
+    "status": "needs_more",
+    "is_sufficient": false,
+    "issues": [
+      "직무명만 있고 맡을 주요 업무가 설명되지 않음"
+    ],
+    "followup_question": "청소부 직무에서 주로 맡을 업무를 알려 주세요.",
+    "response_message": "보완이 필요합니다.\n- 직무명만 있고 맡을 주요 업무가 설명되지 않음\n\n청소부 직무에서 주로 맡을 업무를 알려 주세요."
+  }
+]

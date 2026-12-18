@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>면접 앱 · LangGraph StateGraph 구조도</title>
+  <style>
+    :root{--ink:#18243b;--muted:#68758d;--line:#dbe3ef;--blue:#365cf5;--blue-soft:#edf1ff;--teal:#087f76;--teal-soft:#e7f7f4;--amber:#a96808;--amber-soft:#fff5df;--paper:#fff;--bg:#f4f7fc;--violet:#7352c9;--violet-soft:#f1edff}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:ui-sans-serif,system-ui,-apple-system,"Noto Sans KR",sans-serif;line-height:1.55}
+    .wrap{max-width:1240px;margin:0 auto;padding:46px 24px 72px}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--blue);font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}.eyebrow:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--blue)}
+    h1{font-size:clamp(30px,4vw,46px);letter-spacing:-.045em;line-height:1.15;margin:13px 0 12px}.lead{font-size:16px;color:var(--muted);max-width:790px;margin:0 0 30px}
+    .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:18px;margin-bottom:22px}.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 6px 22px #27395c0a}.card h2{font-size:17px;margin:0 0 8px;letter-spacing:-.02em}.card p{margin:0;color:var(--muted);font-size:14px}.state-code{background:#111b2e;color:#e6ecfb;border-radius:12px;padding:15px 17px;margin-top:14px;overflow:auto;font:12px/1.75 ui-monospace,SFMono-Regular,Menlo,monospace}.state-code .key{color:#92b4ff}.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.chip{padding:6px 10px;border-radius:99px;background:#f1f4fa;color:#475571;font-size:12px;font-weight:700}
+    .diagram-shell{background:var(--paper);border:1px solid var(--line);border-radius:20px;box-shadow:0 8px 30px #27395c0a;overflow:hidden}.diagram-head{padding:19px 24px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:16px}.diagram-head h2{font-size:17px;margin:0}.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:11px;color:var(--muted)}.legend span{display:flex;align-items:center;gap:6px}.dot{width:9px;height:9px;border-radius:3px;background:var(--blue)}.dot.llm{background:var(--violet)}.dot.branch{background:#e5a12d}.dot.end{background:var(--teal)}.scroll{overflow:auto;background:radial-gradient(#d9e1ef 0.7px,transparent .7px);background-size:18px 18px}.graph{display:block;width:100%;min-width:850px;height:auto;margin:auto}.node rect,.node polygon{fill:#fff;stroke:#cbd6e6;stroke-width:1.5}.node.input rect{fill:#f7f9fd}.node.llm rect{fill:var(--violet-soft);stroke:#cbbcf4}.node.option rect{fill:var(--blue-soft);stroke:#bdcaff}.node.round rect{fill:var(--teal-soft);stroke:#a9ddd4}.node.end rect{fill:#e7f7f4;stroke:#9bd5cc}.node .title{font-weight:800;font-size:14px;fill:var(--ink)}.node .sub{font-size:11px;fill:#68758d}.node .tag{font-size:10px;font-weight:800;fill:#7250c5;letter-spacing:.05em}.edge{fill:none;stroke:#8b9ab2;stroke-width:1.8;marker-end:url(#arrow)}.edge.loop{stroke:#d29425;marker-end:url(#arrowAmber)}.edge-label{font-size:11px;font-weight:800;fill:#63728a}.edge-label.warn{fill:#a96808}.edge-label.good{fill:#087f76}.lane{fill:#f9fbff;stroke:#e1e8f2;stroke-dasharray:5 5}.lane-label{font-size:11px;font-weight:800;fill:#74819a;letter-spacing:.08em}
+    .below{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}.note{padding:18px;border-radius:15px;background:#fff;border:1px solid var(--line)}.note .n{font:800 11px ui-monospace,monospace;color:var(--blue);margin-bottom:7px}.note h3{margin:0 0 6px;font-size:14px}.note p{margin:0;font-size:13px;color:var(--muted)}.tip{margin-top:18px;padding:16px 19px;border-radius:14px;background:#eef3ff;color:#405071;font-size:13px}.tip strong{color:#243b88}.footer{font-size:12px;color:#8490a4;margin-top:22px}
+    @media(max-width:760px){.wrap{padding:30px 15px 50px}.hero{grid-template-columns:1fr}.below{grid-template-columns:1fr}.diagram-head{align-items:flex-start;flex-direction:column}.graph{min-width:860px}}
+  </style>
+</head>
+<body>
+<main class="wrap">
+  <div class="eyebrow">LangGraph · StateGraph</div>
+  <h1>5라운드 AI 면접<br>그래프 구조도</h1>
+  <p class="lead">회사와 직무 정보를 먼저 확인하고, 면접 유형을 정한 뒤 다섯 번의 질문과 답변을 이어가는 흐름입니다. 정보가 부족하거나 주제에서 벗어나면 입력 단계로 돌아가 다시 확인합니다.</p>
+
+  <section class="hero">
+    <article class="card">
+      <h2>StateGraph는 무엇인가요?</h2>
+      <p>면접 진행 상황을 <b>공유 상태(State)</b>에 담고, 각 작업을 <b>노드(Node)</b>로 만든 다음, 화살표인 <b>엣지(Edge)</b>로 실행 순서를 연결하는 그래프입니다. 조건에 따라 다른 길로 가거나 앞 단계로 돌아갈 수 있습니다.</p>
+      <div class="chips"><span class="chip">State = 면접의 현재 기억</span><span class="chip">Node = 한 가지 작업</span><span class="chip">Edge = 다음 작업으로 이동</span><span class="chip">조건부 엣지 = 분기</span></div>
+    </article>
+    <article class="card">
+      <h2>이 앱에서 공유할 State 예시</h2>
+      <p>노드가 필요한 값을 읽고, 바뀐 값만 반환해 상태를 갱신합니다.</p>
+      <div class="state-code"><span class="key">company</span>: str<br><span class="key">role</span>: str<br><span class="key">interview_type</span>: "기술" | "인성" | "압박"<br><span class="key">round</span>: int  <span style="color:#8794ab"># 1~5</span><br><span class="key">question, answer</span>: str<br><span class="key">history</span>: list  <span style="color:#8794ab"># 질문·답변 기록</span><br><span class="key">company_role_valid</span>: bool</div>
+    </article>
+  </section>
+
+  <section class="diagram-shell">
+    <header class="diagram-head"><h2>실행 흐름 · 입력 검증 후 5라운드 반복</h2><div class="legend"><span><i class="dot"></i>입력·일반 작업</span><span><i class="dot llm"></i>LLM 작업</span><span><i class="dot branch"></i>조건 분기·재질문</span><span><i class="dot end"></i>완료</span></div></header>
+    <div class="scroll">
+      <svg class="graph" viewBox="0 0 1100 1320" role="img" aria-label="회사와 직무 입력부터 5라운드 면접 완료까지의 StateGraph">
+        <defs>
+          <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#8b9ab2"/></marker>
+          <marker id="arrowAmber" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#d29425"/></marker>
+        </defs>
+        <!-- flow lines -->
+        <path class="edge" d="M550 74 L550 111"/><path class="edge" d="M550 181 L550 222"/><path class="edge" d="M550 292 L550 325"/>
+        <path class="edge" d="M550 415 L550 456"/><path class="edge" d="M550 526 L550 568"/>
+        <path class="edge" d="M550 625 L550 660"/><path class="edge" d="M550 720 L550 748"/>
+        <path class="edge" d="M550 811 L550 830"/><path class="edge" d="M550 876 L550 892"/>
+        <path class="edge" d="M550 951 L550 968"/><path class="edge" d="M550 1014 L550 1030"/>
+        <path class="edge" d="M550 1089 L550 1105"/><path class="edge" d="M550 1165 L550 1192"/>
+        <!-- invalid input: explain what's missing, then ask for details again -->
+        <path class="edge loop" d="M475 370 L315 370"/>
+        <path class="edge loop" d="M170 333 C170 250 230 145 425 145"/>
+        <!-- iteration loop from round gate back to next question -->
+        <path class="edge loop" d="M705 1060 C930 1060 925 690 655 690"/>
+        <text class="edge-label warn" x="343" y="356">아니오</text>
+        <text class="edge-label warn" x="174" y="252" transform="rotate(-65 174 252)">정보 보완 후 입력으로</text>
+        <text class="edge-label good" x="565" y="310">예 · 유효</text>
+        <text class="edge-label" x="563" y="644">유형별 질문 생성</text>
+        <text class="edge-label" x="563" y="1075">round &lt; 5 · 다음 라운드</text>
+
+        <g class="node input"><rect x="445" y="20" width="210" height="54" rx="14"/><text class="title" x="550" y="43" text-anchor="middle">START</text><text class="sub" x="550" y="60" text-anchor="middle">면접 세션 시작</text></g>
+        <g class="node input"><rect x="425" y="111" width="250" height="70" rx="14"/><text class="title" x="550" y="139" text-anchor="middle">회사·직무 입력</text><text class="sub" x="550" y="160" text-anchor="middle">회사 설명과 지원 직무를 받음</text></g>
+        <g class="node llm"><rect x="425" y="222" width="250" height="70" rx="14"/><text class="tag" x="550" y="244" text-anchor="middle">LLM NODE</text><text class="title" x="550" y="263" text-anchor="middle">입력 내용 검사</text><text class="sub" x="550" y="281" text-anchor="middle">회사·직무 정보가 면접에 충분한가?</text></g>
+        <g class="node"><polygon points="550,325 625,370 550,415 475,370"/><text class="title" x="550" y="366" text-anchor="middle">적절한가?</text><text class="sub" x="550" y="383" text-anchor="middle">조건 분기</text></g>
+        <g class="node llm"><rect x="25" y="333" width="290" height="74" rx="14"/><text class="tag" x="170" y="353" text-anchor="middle">LLM NODE · 재질문</text><text class="title" x="170" y="375" text-anchor="middle">빠진 핵심을 짚어 보완 요청</text><text class="sub" x="170" y="394" text-anchor="middle">예: 회사 설명 또는 직무를 구체화해 주세요</text></g>
+        <g class="node option"><rect x="425" y="456" width="250" height="70" rx="14"/><text class="title" x="550" y="483" text-anchor="middle">면접관 옵션 선택</text><text class="sub" x="550" y="505" text-anchor="middle">기술 · 인성 · 압박 중 하나</text></g>
+        <g class="node llm"><rect x="425" y="568" width="250" height="57" rx="14"/><text class="tag" x="550" y="588" text-anchor="middle">LLM NODE</text><text class="title" x="550" y="610" text-anchor="middle">면접 상태 초기화 · round = 1</text></g>
+
+        <rect class="lane" x="335" y="648" width="430" height="456" rx="20"/>
+        <text class="lane-label" x="355" y="672">5개 라운드 · 질문 → 답변 → 평가</text>
+        <g class="node llm"><rect x="425" y="680" width="250" height="60" rx="14"/><text class="tag" x="550" y="700" text-anchor="middle">LLM NODE · round 값 사용</text><text class="title" x="550" y="724" text-anchor="middle">질문 생성 · 라운드별 질문</text></g>
+        <g class="node input"><rect x="425" y="748" width="250" height="63" rx="14"/><text class="title" x="550" y="775" text-anchor="middle">지원자 답변 입력</text><text class="sub" x="550" y="796" text-anchor="middle">답변을 State와 history에 저장</text></g>
+        <g class="node llm"><rect x="425" y="830" width="250" height="64" rx="14"/><text class="tag" x="550" y="849" text-anchor="middle">LLM NODE</text><text class="title" x="550" y="870" text-anchor="middle">답변 피드백 · 다음 질문 준비</text><text class="sub" x="550" y="887" text-anchor="middle">유형·직무 맥락을 반영</text></g>
+        <g class="node"><polygon points="550,892 625,922 550,951 475,922"/><text class="title" x="550" y="926" text-anchor="middle">라운드 확인</text></g>
+        <g class="node input"><rect x="425" y="968" width="250" height="46" rx="12"/><text class="title" x="550" y="997" text-anchor="middle">round += 1</text></g>
+        <g class="node"><polygon points="550,1030 705,1060 550,1089 395,1060"/><text class="title" x="550" y="1057" text-anchor="middle">5라운드가 끝났나?</text><text class="sub" x="550" y="1074" text-anchor="middle">조건부 엣지</text></g>
+        <text class="edge-label warn" x="721" y="1046">아니오</text>
+        <text class="edge-label good" x="715" y="1080">예 · round = 5</text>
+        <g class="node end"><rect x="425" y="1105" width="250" height="60" rx="14"/><text class="title" x="550" y="1131" text-anchor="middle">면접 결과 정리</text><text class="sub" x="550" y="1152" text-anchor="middle">5개 질문·답변 요약 및 종합 피드백</text></g>
+        <g class="node end"><rect x="465" y="1192" width="170" height="54" rx="27"/><text class="title" x="550" y="1225" text-anchor="middle">END</text></g>
+      </svg>
+    </div>
+  </section>
+
+  <section class="below">
+    <article class="note"><div class="n">01 · INPUT</div><h3>입력을 검사하고 재질문</h3><p>회사나 직무가 불분명하면 LLM이 부족한 점을 짚어 다시 묻습니다. 충분한 정보가 모이면 옵션 선택으로 진행합니다.</p></article>
+    <article class="note"><div class="n">02 · ROUTING</div><h3>면접 유형에 맞춰 질문</h3><p>기술·인성·압박 중 선택한 유형과 회사·직무를 질문 생성 노드에 함께 전달합니다.</p></article>
+    <article class="note"><div class="n">03 · LOOP</div><h3>State로 5회 반복 제어</h3><p>round와 답변 기록을 State에 저장합니다. 조건부 엣지가 round를 확인해 다음 질문으로 돌아가거나 면접을 종료합니다.</p></article>
+  </section>
+  <div class="tip"><strong>LangGraph 구현 포인트</strong>　StateGraph에 상태 스키마를 지정하고 각 네모를 노드로 등록합니다. 일반 엣지로 순서를 잇고, 입력 적절성 및 round 검사에는 조건부 엣지를 연결합니다. 보통 사용자 답변을 기다리는 지점은 그래프를 멈췄다가 입력을 받은 뒤 이어가도록 구성합니다.</div>
+  <p class="footer">구조도 개념 예시 · 실제 구현에서는 입력 검증 기준, 라운드별 질문 정책, 사용자 응답 대기 방식에 따라 노드와 상태 필드를 조정할 수 있습니다.</p>
+</main>
+</body>
+</html>

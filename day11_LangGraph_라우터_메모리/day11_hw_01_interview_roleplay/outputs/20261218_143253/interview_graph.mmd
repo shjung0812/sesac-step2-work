@@ -1,0 +1,36 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	validate_company_role(validate_company_role)
+	accept_company_role(accept_company_role)
+	request_company_role_update(request_company_role_update)
+	wait_for_company_role_update(wait_for_company_role_update)
+	wait_for_interview_type(wait_for_interview_type)
+	generate_interview_question(generate_interview_question)
+	wait_for_answer(wait_for_answer)
+	record_answer(record_answer)
+	evaluate_interview(evaluate_interview)
+	advance_round(advance_round)
+	finish_interview(finish_interview)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> validate_company_role;
+	accept_company_role --> wait_for_interview_type;
+	advance_round --> generate_interview_question;
+	evaluate_interview --> finish_interview;
+	generate_interview_question --> wait_for_answer;
+	record_answer -. &nbsp;next_question&nbsp; .-> advance_round;
+	record_answer -. &nbsp;finish&nbsp; .-> evaluate_interview;
+	request_company_role_update --> wait_for_company_role_update;
+	validate_company_role -. &nbsp;ready&nbsp; .-> accept_company_role;
+	validate_company_role -. &nbsp;needs_more&nbsp; .-> request_company_role_update;
+	wait_for_answer --> record_answer;
+	wait_for_company_role_update --> validate_company_role;
+	wait_for_interview_type --> generate_interview_question;
+	finish_interview --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc
